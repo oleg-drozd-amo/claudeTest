@@ -16,6 +16,8 @@ struct ContentView: View {
             Text("Hello, claude!")
         }
         .padding()
+        .frame(maxWidth: .infinity, maxHeight: .infinity)
+        .background(Color.yellow)
     }
 }
 
